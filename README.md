@@ -48,10 +48,12 @@ Agentes con LLM, RAG, LangGraph, MCP y n8n
 
 **RRHH y gestión**
 
-Nóminas y administración de personal<br>
-Selección y onboarding<br>
-Excel avanzado<br>
-Microsoft Dynamics y Holded
+<img src="https://api.iconify.design/fluent-emoji-flat/receipt.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Nóminas y administración de personal<br>
+<img src="https://api.iconify.design/fluent-emoji-flat/busts-in-silhouette.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Selección de personal<br>
+<img src="https://api.iconify.design/fluent-emoji-flat/handshake.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Onboarding y formación<br>
+<img src="https://api.iconify.design/vscode-icons/file-type-excel.svg" width="22" height="22" align="absmiddle" alt="Excel">&nbsp; Excel avanzado<br>
+<img src="https://api.iconify.design/simple-icons/dynamics365.svg?color=%230B53CE" width="22" height="22" align="absmiddle" alt="Dynamics 365">&nbsp; Microsoft Dynamics<br>
+<img src="https://api.iconify.design/fluent-emoji-flat/bar-chart.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Holded (facturación y gestión)
 
 </td>
 </tr>
