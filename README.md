@@ -24,22 +24,39 @@ Me interesa que las herramientas de RRHH se implanten bien, que la gente sepa us
 | [Agente personal en Telegram](https://github.com/carolina-kaechele/openclaw-connection) | Asistente autoalojado conectado a Google Docs y Calendar por MCP | VPS, MCP, LiteLLM |
 | [Les Meves Mascotes](https://github.com/carolina-kaechele/les-meves-mascotes) | App móvil en catalán con inicio de sesión y datos en la nube | Flutter, Firebase |
 
-### Herramientas
+### Con qué trabajo
 
-![Python](https://img.shields.io/badge/Python-B0432A?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-B0432A?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-B0432A?style=flat-square&logo=javascript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-B0432A?style=flat-square&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-B0432A?style=flat-square&logo=fastapi&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-B0432A?style=flat-square&logo=flutter&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-B0432A?style=flat-square&logo=kotlin&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-B0432A?style=flat-square&logo=postgresql&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-D18356?style=flat-square&logo=n8n&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel_avanzado-D18356?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Dynamics](https://img.shields.io/badge/Microsoft_Dynamics-D18356?style=flat-square&logo=dynamics365&logoColor=white)
-![Holded](https://img.shields.io/badge/Holded-D18356?style=flat-square)
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Desarrollo**
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,nextjs,react,flutter,kotlin&theme=light&perline=4" alt="Python, TypeScript, JavaScript, Next.js, React, Flutter, Kotlin">
+
+</td>
+<td width="33%" valign="top">
+
+**Datos, APIs e IA**
+
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase,docker,firebase,git&theme=light&perline=4" alt="FastAPI, PostgreSQL, Supabase, Docker, Firebase, Git">
+
+Agentes con LLM, RAG, LangGraph, MCP y n8n
+
+</td>
+<td width="33%" valign="top">
+
+**RRHH y gestión**
+
+Nóminas y administración de personal<br>
+Selección y onboarding<br>
+Excel avanzado<br>
+Microsoft Dynamics y Holded
+
+</td>
+</tr>
+</table>
 
 ### Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Carolina_Kaechele-B0432A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carolina-kaechele-707338235/)
-[![Email](https://img.shields.io/badge/Email-carolina.kaechele@outlook.com-D18356?style=flat-square&logo=maildotru&logoColor=white)](mailto:carolina.kaechele@outlook.com)
+[LinkedIn](https://www.linkedin.com/in/carolina-kaechele-707338235/) &nbsp;|&nbsp; [carolina.kaechele@outlook.com](mailto:carolina.kaechele@outlook.com)
