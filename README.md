@@ -17,14 +17,47 @@ Me interesa que las herramientas de RRHH se implanten bien, que la gente sepa us
 
 ### Proyectos destacados
 
-| Proyecto | Qué es | Tecnologías |
-|---|---|---|
-| [Nexova, Talent Pipeline Tracker](https://github.com/carolina-kaechele/company-project-ai-engineering) | Web, backoffice, API y tracker de candidaturas para una consultora de selección (proyecto de bootcamp) | Next.js, TypeScript, FastAPI, Astro |
-| [Homefix Connect](https://github.com/femCodersClub-vonage-program/homefix-connect) | Visita virtual de averías en viviendas de alquiler: videollamada inquilina-técnica y SMS automáticos al terminar. Proyecto en equipo del programa FemCoders Club con Vonage | React, TypeScript, Node, Prisma, Vonage Video y Messages |
-| [El Racó dels Jocs](https://carolina-kaechele.github.io/racodelsjocs/) | Portal de juegos infantiles en catalán, sin anuncios ni datos personales | HTML, CSS, JavaScript |
-| [Agente de inventario con IA](https://github.com/carolina-kaechele/inventory-agent) | Agente que consulta y actualiza el stock hablando en lenguaje natural | Python, FastAPI, LLM |
-| [Agente personal en Telegram](https://github.com/carolina-kaechele/openclaw-connection) | Asistente autoalojado conectado a Google Docs y Calendar por MCP | VPS, MCP, LiteLLM |
-| [Les Meves Mascotes](https://github.com/carolina-kaechele/les-meves-mascotes) | App móvil en catalán con inicio de sesión y datos en la nube | Flutter, Firebase |
+#### [Homefix Connect](https://github.com/femCodersClub-vonage-program/homefix-connect)
+<sub>Proyecto en equipo, programa FemCoders Club con Vonage</sub>
+
+**El problema:** Cuando se rompe algo en un piso de alquiler, coordinar la reparación exige muchos mensajes entre inquilina, técnica y gestora, y nadie sabe bien en qué estado está la incidencia.<br>
+**La solución:** Una visita virtual: inquilina y técnica entran a una videollamada desde el navegador y, al terminar, la gestora y la inquilina reciben un SMS automático confirmando la visita.<br>
+<sub>React, TypeScript, Node, Express, Prisma, PostgreSQL, Vonage Video y Messages API</sub>
+
+#### [El Racó dels Jocs](https://carolina-kaechele.github.io/racodelsjocs/)
+<sub>Proyecto personal, publicado</sub>
+
+**El problema:** Mi hija jugaba en un portal de juegos infantiles que mostraba anuncios para adultos, y no había forma de bloquearlos.<br>
+**La solución:** Le hice su propio portal: juegos en catalán, estilo kawaii, sin anuncios, sin compras y sin pedir datos personales. Lo usa en casa y en el cole.<br>
+<sub>HTML, CSS, JavaScript, Canvas</sub>
+
+#### RellenaPDF
+<sub>Proyecto personal, en desarrollo</sub>
+
+**El problema:** En cada trámite hay que escribir a mano los mismos datos personales en formularios PDF distintos y después firmarlos uno a uno.<br>
+**La solución:** Una aplicación que rellena los formularios con un perfil guardado, localiza el certificado digital y deja cada documento listo para firmar.<br>
+<sub>Automatización, PDF, firma electrónica</sub>
+
+#### [Nexova, Talent Pipeline Tracker](https://github.com/carolina-kaechele/company-project-ai-engineering)
+<sub>Bootcamp AI Engineering, consultora ficticia</sub>
+
+**El problema:** Un equipo de selección que lleva muchas candidaturas a la vez pierde de vista en qué etapa está cada persona.<br>
+**La solución:** Un tracker del pipeline con filtros por estado y etapa, búsqueda y notas, protegido con inicio de sesión, más la web pública de registro de talento y una API propia.<br>
+<sub>Next.js, TypeScript, FastAPI, Astro</sub>
+
+#### [Agente de inventario con IA](https://github.com/carolina-kaechele/inventory-agent)
+<sub>Bootcamp AI Engineering</sub>
+
+**El problema:** La dueña de una tienda pequeña lleva el stock a mano y no sabe a tiempo qué se está agotando.<br>
+**La solución:** Un agente al que le habla en lenguaje natural ("acaban de llegar 30 unidades", "¿qué se está agotando?") y que consulta y actualiza el inventario a través de una API.<br>
+<sub>Python, FastAPI, LLM con tool calling</sub>
+
+#### [Les Meves Mascotes](https://github.com/carolina-kaechele/les-meves-mascotes)
+<sub>Curso de Flutter, CIFO La Violeta</sub>
+
+**El problema:** Es fácil olvidar cuándo toca la vacuna o la desparasitación de cada mascota.<br>
+**La solución:** Una app móvil en catalán con la ficha y el historial de salud de cada mascota, con inicio de sesión y datos en la nube.<br>
+<sub>Flutter, Dart, Firebase</sub>
 
 ### Con qué trabajo
 
