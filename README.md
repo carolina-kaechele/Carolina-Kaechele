@@ -55,8 +55,8 @@ Me interesa que las herramientas de RRHH se implanten bien, que la gente sepa us
 #### [Les Meves Mascotes](https://github.com/carolina-kaechele/les-meves-mascotes)
 <sub>Curso de Flutter, CIFO La Violeta</sub>
 
-**El problema:** Es fácil olvidar cuándo toca la vacuna o la desparasitación de cada mascota.<br>
-**La solución:** Una app móvil en catalán con la ficha y el historial de salud de cada mascota, con inicio de sesión y datos en la nube.<br>
+**El problema:** En las protectoras de animales, el control de vacunas y desparasitaciones de cada animal se lleva a mano en un bloc de notas, y es fácil que algo se pierda o se pase la fecha.<br>
+**La solución:** Una app móvil en catalán con la ficha y el historial de salud de cada animal, con inicio de sesión y los datos guardados en la nube.<br>
 <sub>Flutter, Dart, Firebase</sub>
 
 ### Con qué trabajo
