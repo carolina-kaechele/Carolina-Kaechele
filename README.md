@@ -17,6 +17,13 @@ Me interesa que las herramientas de RRHH se implanten bien, que la gente sepa us
 
 ### Proyectos destacados
 
+#### Radar de empleo con IA
+<sub>Proyecto propio, en uso · [ver demo con datos ficticios](https://claude.ai/artifact/SYtNbQ23CuFejfC85rzk8S)</sub>
+
+**El problema:** Buscar trabajo obliga a revisar a diario muchos portales, adaptar el CV a cada oferta y llevar la cuenta de dónde te has postulado. Es mucho trabajo repetitivo y se escapan oportunidades.<br>
+**La solución:** Un radar que reúne las ofertas que encajan con mi perfil y las puntúa. Con un botón genera un CV y una carta adaptados sin inventar nada y, tras mi aprobación, envía la candidatura y la pasa a un tablero de seguimiento. Diseñado con criterios de RGPD y del Reglamento de IA: solo datos públicos de la oferta, sin datos personales de terceros y con supervisión humana en cada paso.<br>
+<sub>Claude (agentes y tareas programadas), automatización de navegador, generación de documentos, tablero de datos</sub>
+
 #### [Homefix Connect](https://github.com/femCodersClub-vonage-program/homefix-connect)
 <sub>Proyecto en equipo, programa FemCoders Club con Vonage</sub>
 
