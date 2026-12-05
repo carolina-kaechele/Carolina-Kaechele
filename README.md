@@ -10,6 +10,7 @@ Me interesa que las herramientas de RRHH se implanten bien, que la gente sepa us
 
 ### En qué estoy ahora
 
+- Desarrollando en equipo **Homefix Connect** con la API de Vonage (programa FemCoders Club)
 - Construyendo **Nexova**, una plataforma de selección con tracker de candidaturas, API propia y agentes de IA
 - Terminando **DAM** y el curso de **Flutter** del CIFO
 - Formándome en **protección de datos y GRC**
@@ -19,6 +20,7 @@ Me interesa que las herramientas de RRHH se implanten bien, que la gente sepa us
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
 | [Nexova, Talent Pipeline Tracker](https://github.com/carolina-kaechele/company-project-ai-engineering) | Web, backoffice, API y tracker de candidaturas para una consultora de selección (proyecto de bootcamp) | Next.js, TypeScript, FastAPI, Astro |
+| [Homefix Connect](https://github.com/femCodersClub-vonage-program/homefix-connect) | Visita virtual de averías en viviendas de alquiler: videollamada inquilina-técnica y SMS automáticos al terminar. Proyecto en equipo del programa FemCoders Club con Vonage | React, TypeScript, Node, Prisma, Vonage Video y Messages |
 | [El Racó dels Jocs](https://carolina-kaechele.github.io/racodelsjocs/) | Portal de juegos infantiles en catalán, sin anuncios ni datos personales | HTML, CSS, JavaScript |
 | [Agente de inventario con IA](https://github.com/carolina-kaechele/inventory-agent) | Agente que consulta y actualiza el stock hablando en lenguaje natural | Python, FastAPI, LLM |
 | [Agente personal en Telegram](https://github.com/carolina-kaechele/openclaw-connection) | Asistente autoalojado conectado a Google Docs y Calendar por MCP | VPS, MCP, LiteLLM |
