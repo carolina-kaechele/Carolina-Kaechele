@@ -41,8 +41,9 @@ Me interesa que las herramientas de RRHH se implanten bien, que la gente sepa us
 
 **Datos, APIs e IA**
 
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,supabase,docker,firebase,git&theme=light&perline=4" alt="FastAPI, PostgreSQL, Supabase, Docker, Firebase, Git">
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma,postgres,supabase,docker,firebase,git&theme=light&perline=5" alt="Node.js, Express, FastAPI, Prisma, PostgreSQL, Supabase, Docker, Firebase, Git">
 
+<img src="https://api.iconify.design/simple-icons/vonage.svg" width="22" height="22" align="absmiddle" alt="Vonage">&nbsp; Vonage Video y Messages API<br>
 Agentes con LLM, RAG, LangGraph, MCP y n8n
 
 </td>
