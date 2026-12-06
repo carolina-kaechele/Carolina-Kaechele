@@ -4,7 +4,7 @@
 
 Llevo **más de 20 años en recursos humanos**: selección, nóminas, absentismo, formación y administración de personal. Fui la analista funcional de un software de nóminas que se diseñó en mi empresa, se vendió a otras organizaciones y todavía se usa.
 
-Hoy uno ese conocimiento con el desarrollo: estudio **Desarrollo de Aplicaciones Multiplataforma (DAM)**, hago un **bootcamp de AI Engineering** y me formo en **ciberseguridad y protección de datos**.
+Hoy uno ese conocimiento con el desarrollo: estudio **Desarrollo de Aplicaciones Multiplataforma (DAM)**,  **AI Engineering** y me formo en **ciberseguridad y protección de datos**.
 
 Me interesa que las herramientas de RRHH se implanten bien, que la gente sepa usarlas y que los datos de las personas estén protegidos.
 
@@ -12,7 +12,6 @@ Me interesa que las herramientas de RRHH se implanten bien, que la gente sepa us
 
 - Desarrollando en equipo **Homefix Connect** con la API de Vonage (programa FemCoders Club)
 - Construyendo **Nexova**, una plataforma de selección con tracker de candidaturas, API propia y agentes de IA
-- Terminando **DAM** y el curso de **Flutter** del CIFO
 - Formándome en **protección de datos y GRC**
 
 ### Proyectos destacados
