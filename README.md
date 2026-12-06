@@ -1,4 +1,4 @@
-<img src="banner.png" alt="Carolina Kaechele, RRHH + Software" width="100%">
+<img src="banner-azul-dorado.png" alt="Carolina Kaechele, RRHH + Software" width="100%">
 
 ## Hola, soy Carolina
 
