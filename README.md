@@ -1,4 +1,4 @@
-<img src="banner-people-technology.png" alt="People &amp; Technology: HR, Software Development, Data Protection" width="100%">
+<img src="banner-people-technology-hd.png" alt="People &amp; Technology: HR, Software Development, Data Protection" width="100%">
 
 ## 
 
