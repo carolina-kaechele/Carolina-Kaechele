@@ -1,6 +1,6 @@
 <img src="banner-people-technology.png" alt="People &amp; Technology: HR, Software Development, Data Protection" width="100%">
 
-## Hola, soy Carolina
+## 
 
 Llevo **más de 20 años en recursos humanos**: selección, nóminas, absentismo, formación y administración de personal. Fui la analista funcional de un software de nóminas que se diseñó en mi empresa, se vendió a otras organizaciones y todavía se usa.
 
