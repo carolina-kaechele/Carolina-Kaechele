@@ -10,7 +10,6 @@ Me interesa que las herramientas de RRHH se implanten bien, que la gente sepa us
 
 ### En qué estoy ahora
 
-- Desarrollando en equipo **Homefix Connect** con la API de Vonage (programa FemCoders Club)
 - Construyendo **Nexova**, una plataforma de selección con tracker de candidaturas, API propia y agentes de IA
 - Formándome en **protección de datos y GRC**
 
@@ -24,7 +23,7 @@ Me interesa que las herramientas de RRHH se implanten bien, que la gente sepa us
 <sub>Claude (agentes y tareas programadas), automatización de navegador, generación de documentos, tablero de datos</sub>
 
 #### [Homefix Connect](https://github.com/femCodersClub-vonage-program/homefix-connect)
-<sub>Proyecto en equipo, programa FemCoders Club con Vonage</sub>
+<sub>Proyecto en equipo, programa FemCoders Club con Vonage · octubre a diciembre de 2026</sub>
 
 **El problema:** Cuando se rompe algo en un piso de alquiler, coordinar la reparación exige muchos mensajes entre inquilina, técnica y gestora, y nadie sabe bien en qué estado está la incidencia.<br>
 **La solución:** Una visita virtual: inquilina y técnica entran a una videollamada desde el navegador y, al terminar, la gestora y la inquilina reciben un SMS automático confirmando la visita.<br>
